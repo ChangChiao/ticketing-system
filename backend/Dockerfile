@@ -7,7 +7,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -o /api ./cmd/api
 RUN CGO_ENABLED=0 go build -o /migrate ./cmd/migrate
 
-FROM alpine:3.19
+FROM alpine:3.22
 RUN apk add --no-cache ca-certificates
 COPY --from=builder /api /api
 COPY --from=builder /migrate /migrate

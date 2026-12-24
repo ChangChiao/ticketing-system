@@ -14,22 +14,22 @@
   "description": "",
   "dependencies": {
     "@marsidev/react-turnstile": "^1.4.2",
-    "next": "^16.2.1",
+    "next": "^16.5.3",
     "qrcode.react": "^4.2.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "zustand": "^5.0.12"
   },
   "overrides": {
-    "postcss": "8.5.12"
+    "postcss": "8.5.23"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.2.2",
     "@types/node": "^25.5.0",
     "@types/react": "^19.2.14",
     "eslint": "^9.39.4",
-    "eslint-config-next": "^16.2.4",
-    "postcss": "8.5.12",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "8.5.23",
     "tailwindcss": "^4.2.2",
     "typescript": "^5.9.3"
   }
